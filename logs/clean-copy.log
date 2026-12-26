@@ -1,0 +1,50 @@
+C 5 h = 0 witness OK
+C 6 h = 0 witness OK
+C 7 h = 0 witness OK
+C 8 h = 0 witness OK
+C 9 h = 0 witness OK
+C 10 h = 2 witness OK
+C 11 h = 2 witness OK
+C 12 h = 2 witness OK
+C 13 h = 2 witness OK
+C 14 h = 2 witness OK
+C 15 h = 3 witness OK
+C 16 h = 3 witness OK
+C 17 h = 4 witness OK
+C 18 h = 4 witness OK
+P 5 h = 0 witness OK
+P 6 h = 1 witness OK
+P 7 h = 1 witness OK
+P 8 h = 1 witness OK
+P 9 h = 1 witness OK
+P 10 h = 2 witness OK
+P 11 h = 2 witness OK
+P 12 h = 2 witness OK
+P 13 h = 3 witness OK
+P 14 h = 3 witness OK
+P 15 h = 3 witness OK
+P 16 h = 4 witness OK
+P 17 h = 4 witness OK
+C 10 brute-force: no witness with < 2 edges
+C 11 brute-force: no witness with < 2 edges
+C 12 brute-force: no witness with < 2 edges
+C 13 brute-force: no witness with < 2 edges
+C 14 brute-force: no witness with < 2 edges
+C 15 brute-force: no witness with < 3 edges
+C 16 brute-force: no witness with < 3 edges
+C 17 brute-force: no witness with < 4 edges
+C 18 brute-force: no witness with < 4 edges
+P 10 brute-force: no witness with < 2 edges
+P 11 brute-force: no witness with < 2 edges
+P 12 brute-force: no witness with < 2 edges
+P 13 brute-force: no witness with < 3 edges
+P 14 brute-force: no witness with < 3 edges
+P 15 brute-force: no witness with < 3 edges
+P 16 brute-force: no witness with < 4 edges
+P 17 brute-force: no witness with < 4 edges
+P 6 brute-force: no witness with < 1 edges
+P 7 brute-force: no witness with < 1 edges
+P 8 brute-force: no witness with < 1 edges
+P 9 brute-force: no witness with < 1 edges
+negative controls PASS
+PASS

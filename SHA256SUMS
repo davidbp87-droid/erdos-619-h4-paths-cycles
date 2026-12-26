@@ -1,0 +1,9 @@
+cc91b5edb532b356c98f45492daa5aaeae66d1f4113fff5bb2d5f970f6a65803  ./ADVERSARIAL.md
+d6e48a3589b6eaa0a42657f61bed278d1c8102782296be4e2f0d4edec0494313  ./README.md
+c30de52034c7b132c042eecb370afccf6801adab0b853ec075ddab4679b7fbd2  ./SUBMISSION.md
+d38e1705de5b3e4ea2a9af43681ca238ccdcc48fb5724b33a95faf39821e5421  ./code/__pycache__/verify.cpython-312.pyc
+870c3d6be835736ffbe3dd5286860f7a9e0a4804a0de3dd66520f11e355ee21a  ./code/compute.py
+93b15cc21d8cbc1819dd60be656636bdbedcc3552ab3a48692735f178c789e49  ./code/verify.py
+2e6b4f12f24f92dbf3afdbcc352bcefe2e36bac63a62ea67ab8809fa5e3b857b  ./data/results.json
+97a192467114b48ebb7a21d38a02f39026fb58b43f7af1a0aee10bf2976b931f  ./logs/clean-copy.log
+97a192467114b48ebb7a21d38a02f39026fb58b43f7af1a0aee10bf2976b931f  ./logs/verify.log

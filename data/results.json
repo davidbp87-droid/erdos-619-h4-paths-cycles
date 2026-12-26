@@ -1,0 +1,443 @@
+{
+ "C10": {
+  "added": [
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "h": 2,
+  "kind": "C",
+  "n": 10,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "C11": {
+  "added": [
+   [
+    0,
+    8
+   ],
+   [
+    2,
+    10
+   ]
+  ],
+  "h": 2,
+  "kind": "C",
+  "n": 11,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "C12": {
+  "added": [
+   [
+    1,
+    8
+   ],
+   [
+    5,
+    11
+   ]
+  ],
+  "h": 2,
+  "kind": "C",
+  "n": 12,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "C13": {
+  "added": [
+   [
+    0,
+    7
+   ],
+   [
+    3,
+    10
+   ]
+  ],
+  "h": 2,
+  "kind": "C",
+  "n": 13,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "C14": {
+  "added": [
+   [
+    5,
+    12
+   ],
+   [
+    1,
+    9
+   ]
+  ],
+  "h": 2,
+  "kind": "C",
+  "n": 14,
+  "optimality": "brute-force subsets of size h-1",
+  "status": "optimal"
+ },
+ "C15": {
+  "added": [
+   [
+    6,
+    14
+   ],
+   [
+    4,
+    12
+   ],
+   [
+    2,
+    10
+   ]
+  ],
+  "h": 3,
+  "kind": "C",
+  "n": 15,
+  "optimality": "brute-force subsets of size h-1",
+  "status": "optimal"
+ },
+ "C16": {
+  "added": [
+   [
+    4,
+    12
+   ],
+   [
+    2,
+    10
+   ],
+   [
+    7,
+    15
+   ]
+  ],
+  "h": 3,
+  "kind": "C",
+  "n": 16,
+  "optimality": "brute-force subsets of size h-1",
+  "status": "optimal"
+ },
+ "C17": {
+  "added": [
+   [
+    3,
+    11
+   ],
+   [
+    0,
+    8
+   ],
+   [
+    3,
+    16
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "h": 4,
+  "kind": "C",
+  "n": 17,
+  "optimality": "brute-force subsets of size h-1",
+  "status": "optimal"
+ },
+ "C18": {
+  "added": [
+   [
+    5,
+    15
+   ],
+   [
+    10,
+    15
+   ],
+   [
+    1,
+    12
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "h": 4,
+  "kind": "C",
+  "n": 18,
+  "optimality": "brute-force subsets of size h-1",
+  "status": "optimal"
+ },
+ "C5": {
+  "added": [],
+  "h": 0,
+  "kind": "C",
+  "n": 5,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "C6": {
+  "added": [],
+  "h": 0,
+  "kind": "C",
+  "n": 6,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "C7": {
+  "added": [],
+  "h": 0,
+  "kind": "C",
+  "n": 7,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "C8": {
+  "added": [],
+  "h": 0,
+  "kind": "C",
+  "n": 8,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "C9": {
+  "added": [],
+  "h": 0,
+  "kind": "C",
+  "n": 9,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "P10": {
+  "added": [
+   [
+    1,
+    8
+   ],
+   [
+    5,
+    9
+   ]
+  ],
+  "h": 2,
+  "kind": "P",
+  "n": 10,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "P11": {
+  "added": [
+   [
+    0,
+    8
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "h": 2,
+  "kind": "P",
+  "n": 11,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "P12": {
+  "added": [
+   [
+    0,
+    8
+   ],
+   [
+    4,
+    11
+   ]
+  ],
+  "h": 2,
+  "kind": "P",
+  "n": 12,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "P13": {
+  "added": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    8
+   ],
+   [
+    5,
+    11
+   ]
+  ],
+  "h": 3,
+  "kind": "P",
+  "n": 13,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "P14": {
+  "added": [
+   [
+    0,
+    5
+   ],
+   [
+    2,
+    9
+   ],
+   [
+    5,
+    13
+   ]
+  ],
+  "h": 3,
+  "kind": "P",
+  "n": 14,
+  "optimality": "brute-force subsets of size <h (ILP pilot overestimated h=4; corrected by adversarial brute force)",
+  "status": "optimal"
+ },
+ "P15": {
+  "added": [
+   [
+    3,
+    11
+   ],
+   [
+    7,
+    14
+   ],
+   [
+    0,
+    7
+   ]
+  ],
+  "h": 3,
+  "kind": "P",
+  "n": 15,
+  "optimality": "brute-force subsets of size h-1",
+  "status": "optimal"
+ },
+ "P16": {
+  "added": [
+   [
+    5,
+    14
+   ],
+   [
+    5,
+    12
+   ],
+   [
+    1,
+    14
+   ],
+   [
+    1,
+    9
+   ]
+  ],
+  "h": 4,
+  "kind": "P",
+  "n": 16,
+  "optimality": "brute-force subsets of size h-1",
+  "status": "optimal"
+ },
+ "P17": {
+  "added": [
+   [
+    0,
+    5
+   ],
+   [
+    2,
+    9
+   ],
+   [
+    5,
+    13
+   ],
+   [
+    9,
+    16
+   ]
+  ],
+  "h": 4,
+  "kind": "P",
+  "n": 17,
+  "optimality": "brute-force subsets of size h-1",
+  "status": "optimal"
+ },
+ "P5": {
+  "added": [],
+  "h": 0,
+  "kind": "P",
+  "n": 5,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "P6": {
+  "added": [
+   [
+    0,
+    5
+   ]
+  ],
+  "h": 1,
+  "kind": "P",
+  "n": 6,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "P7": {
+  "added": [
+   [
+    0,
+    5
+   ]
+  ],
+  "h": 1,
+  "kind": "P",
+  "n": 7,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "P8": {
+  "added": [
+   [
+    0,
+    6
+   ]
+  ],
+  "h": 1,
+  "kind": "P",
+  "n": 8,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ },
+ "P9": {
+  "added": [
+   [
+    1,
+    7
+   ]
+  ],
+  "h": 1,
+  "kind": "P",
+  "n": 9,
+  "optimality": "ILP (HiGHS) optimal; brute-force checked in verify.py",
+  "status": "optimal"
+ }
+}
