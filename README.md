@@ -36,3 +36,10 @@ Palomar h₃ formalisation declared above). Negative searches are not a
 priority proof.
 
 Reproduce: `python3 code/verify.py` (brute force, ~20 s).
+
+## Reviewer note (2026-12-27)
+Erdős Problem a Day review (submission xnnrih) VERIFIED all 27 values by an
+independent exhaustive search. Per that review, the values are not claimed
+new here: the literature on diameter augmentation of paths and cycles
+should be searched before any novelty claim. The stale "not yet published"
+note and the `.pyc` line in SHA256SUMS have been removed.
